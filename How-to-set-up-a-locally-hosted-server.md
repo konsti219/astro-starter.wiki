@@ -10,12 +10,12 @@ You need:
 3. Run it once (by double-clicking). Windows might warn you that it could be a virus, I promise it's not.
 4. This will generate the default config file `starter.json` and `start.bat`.
 
-![files after first run](images/files_after_first_run.png)
+![Files after first run](images/files_after_first_run.png)
 
 5. Open the `starter.json` in a text editor (like notepad).
 6. Put your username in the owner field and choose a server name to put in the name field.
 
-*Insert Image*
+![Config file](images/config_file.png)
 
 Note: more documentation on the configuration file can be found here: TODO
 
