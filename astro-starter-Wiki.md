@@ -1,4 +1,4 @@
-Welcome to the astro-starter wiki!
+# Welcome to the astro-starter wiki!
 
 Guides:
 -   How to set up a locally hosted server
