@@ -13,7 +13,7 @@ You need:
 ![Files after first run](images/files_after_first_run.png)
 
 5. Open the `starter.json` in a text editor (like notepad).
-6. Put your username in the owner field and choose a server name to put in the name field.
+6. Put your username in the `owner` field and choose a server name to put in the `name` field.
 
 ![Config file](images/config_file.png)
 
