@@ -25,7 +25,7 @@ You need:
 
 5. Open the `starter.json` in a text editor (like notepad).
 6. Put your username in the `owner` field and choose a server name to put in the `name` field.
-7. Put the URL in the `IP` field and the port in the `port` field.
+7. Put the URL (from playit) in the `IP` field and the port in the `port` field. (astro-starter automatically does DNS lookup)
 
 ![Config file](images/config_file_playit.png)
 
