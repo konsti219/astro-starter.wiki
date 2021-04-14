@@ -26,7 +26,7 @@ Note: more documentation on the configuration file can be found here: TODO
 ## Starting the server
 * Start the server by double-clicking `start.bat`
 
-Note (for more advanced users): you can start `astro-starter.exe` in any way you like, the batch is only there to show you the output in case an error occurs.
+Note (for more advanced users): you can start `astro-starter.exe` in any way you like, the batch file is only there to show you the output in case an error occurs.
 
 * The server will now download all the files and start.
 * Manage and stop the server with the web interface at [http://localhost:5000](http://localhost:5000).
