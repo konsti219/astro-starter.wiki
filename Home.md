@@ -1,6 +1,6 @@
 # Welcome to the astro-starter wiki!
 
-**this wiki is still WIP**
+**This wiki is still WIP**
 
 Guides:
 -   [How to set up a locally hosted server](https://github.com/konsti219/astro-starter/wiki/How-to-set-up-a-locally-hosted-server)
