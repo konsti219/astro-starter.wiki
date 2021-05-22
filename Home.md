@@ -9,4 +9,4 @@ Guides:
 -   [How to add Discord integration](https://github.com/konsti219/astro-starter/wiki/How-to-add-Discord-integration)
 
 Docs:
--   [Configuration file (starter.json)](https://github.com/konsti219/astro-starter/wiki/Configuration-file-(starter.json)
+-   [Configuration file - starter.json](https://github.com/konsti219/astro-starter/wiki/Configuration-file---starter.json)
