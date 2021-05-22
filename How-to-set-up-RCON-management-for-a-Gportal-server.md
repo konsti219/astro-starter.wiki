@@ -24,7 +24,7 @@ You need:
             "IP": "<Server IP>",
             "port": <Server port>,
             "consolePort": <Console Port>,
-            "consolePassword": "<Console password (go to Configuration files and find it in AstroServerSetting.ini)>"
+            "consolePassword": "<Console password (go to Configuration files on the GPortal website and find it in AstroServerSetting.ini)>"
         }
     ]
 }
