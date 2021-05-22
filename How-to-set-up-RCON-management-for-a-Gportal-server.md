@@ -29,7 +29,7 @@ You need:
     ]
 }
 ```
-5. Replace the thing in the `<placeholders>` with your information
+5. Replace the things in the `<placeholders>` with your information
 
 Note: more documentation on the configuration file can be found here: TODO
 
