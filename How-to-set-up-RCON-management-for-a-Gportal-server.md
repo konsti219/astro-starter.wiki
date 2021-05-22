@@ -7,7 +7,7 @@ You need:
 
 ## Configuration (Linux)
 1. Create folder, download and generate config
-` mkdir astro-starter && cd astro-starter && curl -L https://github.com/konsti219/astro-starter/releases/download/v0.2.0-beta/astro-starter --output astro-starter && ./astro-starter`
+` mkdir astro-starter && cd astro-starter && wget https://github.com/konsti219/astro-starter/releases/latest/download/astro-starter && ./astro-starter`
 
 2. This will generate the default config file `starter.json`.
 3. Edit the config file with `nano starter.json`.
