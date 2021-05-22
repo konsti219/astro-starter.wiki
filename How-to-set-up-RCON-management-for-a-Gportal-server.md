@@ -33,7 +33,8 @@ You need:
 
 Note: more documentation on the configuration file can be found here: TODO
 
-## Network
+## Configuration (Windows)
+Don't use Windows. It works, but I'm not going to write docs.
 
 ## Starting the tool
 * run `astro-starter` (I recommend using pm2 for this)
