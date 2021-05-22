@@ -33,9 +33,12 @@ You need:
 
 Note: more documentation on the configuration file can be found here: TODO
 
+## Starting the tool (Linux)
+* run `astro-starter` (I recommend using pm2 for this)
+* Manage and stop the server with the web interface at [http://localhost:5000](http://localhost:5000).
+
 ## Configuration (Windows)
 Don't use Windows. It works, but I'm not going to write docs.
 
-## Starting the tool
-* run `astro-starter` (I recommend using pm2 for this)
-* Manage and stop the server with the web interface at [http://localhost:5000](http://localhost:5000).
+## Starting the tool (Windows)
+
