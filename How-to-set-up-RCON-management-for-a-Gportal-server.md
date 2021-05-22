@@ -38,7 +38,7 @@ Note: more documentation on the configuration file can be found here: TODO
 * Manage and stop the server with the web interface at [http://localhost:5000](http://localhost:5000).
 
 ## Configuration (Windows)
-Don't use Windows. It works, but I'm not going to write docs.
+Don't use Windows. Basically download the tool like [for a local server](https://github.com/konsti219/astro-starter/wiki/How-to-set-up-a-locally-hosted-server) and do the configuration file like in The Linux section.
 
 ## Starting the tool (Windows)
 * Start the server by double-clicking `start.bat`
