@@ -41,4 +41,9 @@ Note: more documentation on the configuration file can be found here: TODO
 Don't use Windows. It works, but I'm not going to write docs.
 
 ## Starting the tool (Windows)
+* Start the server by double-clicking `start.bat`
+
+Note (for more advanced users): you can start `astro-starter.exe` in any way you like, the batch file is only there to show you the output in case an error occurs.
+
+* Manage and stop the server with the web interface at [http://localhost:5000](http://localhost:5000).
 
