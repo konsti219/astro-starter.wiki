@@ -12,7 +12,7 @@ You need:
 3. Authenticate with discord.
 4. Add a new custom UDP tunnel.
 5. On the configuration panel just click add for now.
-6. Now you will see your new UDP tunnel, and it’s URL + port. Note down both of these (xxxxx.auto.playit.gg:59415 - URL:port)
+6. Now you will see your new UDP tunnel, and it’s URL + port. Note down both of these (xxxxx.auto.playit.gg:54321 - URL:port)
 7. Edit the tunnel. Now replace the port in the local IP with the one noted down and click update.
 
 ## Server configuration
